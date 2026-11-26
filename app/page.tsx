@@ -28,8 +28,17 @@ const projects = [
     subtitle: "PostgreSQL Database System",
     description:
       "A relational fitness analytics database designed to manage members, workouts, exercises, trainers, attendance, and performance metrics using PostgreSQL.",
-    tags: ["PostgreSQL", "SQL", "Database Design", "Analytics"],
-    github: "#",
+    tags: [
+      "Python",
+      "PostgreSQL",
+      "Pandas",
+      "Scikit-learn",
+      "ETL",
+      "FastAPI",
+      "Streamlit",
+      "Docker"
+    ],
+    github: "https://github.com/Ragual/gym-fitness-analytics",
   },
   {
     number: "03",
