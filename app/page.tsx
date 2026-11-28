@@ -236,6 +236,8 @@ function MagneticButton({
     <a
       ref={buttonRef}
       href={href}
+      target={href === "/resume.pdf" ? "_blank" : undefined}
+      rel={href === "/resume.pdf" ? "noopener noreferrer" : undefined}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       className={`inline-flex items-center justify-center rounded-full border px-6 py-3 text-sm font-medium transition-all duration-200 ${
